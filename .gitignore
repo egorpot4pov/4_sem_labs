@@ -1,0 +1,18 @@
+# Игнорируем всё содержимое папки
+lab_01/*
+
+# Разрешаем только нужные типы файлов
+!lab_01/*.cpp
+!lab_01/*.png
+!lab_01/pig_poly_large.stl
+!lab_01/t13_data.stl
+
+# Исключаем лишние черновики
+lab_01/bottle.cpp
+lab_01/bushing.cpp
+lab_01/chess_rock.cpp
+lab_01/patrick.cpp
+
+# Игнорируем системный мусор
+**/*Zone.Identifier*
+*.msh
