@@ -16,3 +16,6 @@ lab_01/patrick.cpp
 # Игнорируем системный мусор
 **/*Zone.Identifier*
 *.msh
+
+build/
+*.vtu
